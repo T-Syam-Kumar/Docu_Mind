@@ -13,11 +13,6 @@ Try the application online without any installation:
 
 **DocuMind Live:** https://docu-mind-31.streamlit.app/
 
----
-
-##  Connect With Me
-
-* LinkedIn: https://www.linkedin.com/in/syam-kumar-t-a72508280
 
 ---
 
