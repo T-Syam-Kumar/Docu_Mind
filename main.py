@@ -101,7 +101,7 @@ if "pdf_name" not in st.session_state:
 
 with st.sidebar:
 
-    st.header("📂 Upload PDF")
+    st.header(" Upload PDF")
 
     pdf = st.file_uploader(
         "Choose PDF",
@@ -132,7 +132,7 @@ with st.sidebar:
 
     st.divider()
 
-    st.header("📚 Source Chunks")
+    st.header(" Source Chunks")
 
 
 
